@@ -3,7 +3,7 @@ Oh, you want to make your own version of this bot? Good decision! Follow the ste
 
 Step 1) [Make A Discord Bot User](https://discordapp.com/developers/applications/) and Invite it to your server.
 <br><br>
-Step 2) Download the bot zip [from the releases page](https://github.com/anishanne/Argon/releases) and extract it.
+Step 2) Download the bot zip [from the releases page](https://github.com/ArgonMod/ArgonMod/releases) and extract it.
 <br><br>
 Step 3) Open up `config.py` and replace `InsertYourBotTokenHere` with your bot token.
 <br><br>
