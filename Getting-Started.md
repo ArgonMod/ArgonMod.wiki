@@ -9,7 +9,7 @@ Step 3) Open up `config.py` and replace `InsertYourBotTokenHere` with your bot t
 <br><br>
 Step 4) Replace `InsertYourPrefixHere` with your prefix.
 <br><br>
-Step 5) Upload all images from the argon/images folder to the custom emoji section of your server.
+Step 5) Upload all images from the `Argon Source/Assets/` folder to the custom emoji section of your server.
 <br><br>
 Step 6) Replace  things like `senabled` in `config.py` with the emoji strings. (You can get this with adding a `\` before the emoji.
 <br><br>
